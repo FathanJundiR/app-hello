@@ -2,3 +2,5 @@ github.com/FathanJundiR/go-hello-modules v1.0.0 h1:xqSB916B8CYdaIJOCspF3xfb++ebk
 github.com/FathanJundiR/go-hello-modules v1.0.0/go.mod h1:1Z6s1J5zFu/4ZbRWlFqrzszzGDBqt9536dsGN8deuxM=
 github.com/FathanJundiR/go-hello-modules v1.1.0 h1:Hg/BfGTQkVegkDURAqHsnSmGcKi3LWehw/nt3zDgqPw=
 github.com/FathanJundiR/go-hello-modules v1.1.0/go.mod h1:1Z6s1J5zFu/4ZbRWlFqrzszzGDBqt9536dsGN8deuxM=
+github.com/FathanJundiR/go-hello-modules/v2 v2.0.0 h1:71oBMNyLIs/vWVRi8agz65xHwYFM39hkG0lMhuIkkX0=
+github.com/FathanJundiR/go-hello-modules/v2 v2.0.0/go.mod h1:YjLJtTGITlma+YP4Ixz4S/poB4Q3Ypuut523QsY7pIo=
